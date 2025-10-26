@@ -1,0 +1,10 @@
+<h1>All Members</h1>
+<a href="/add/">Add Member</a>
+<ul>
+    {% for m in members %}
+    <li>{{ m.name }} ({{ m.email }})
+        <a href="/edit/{{m.id}}/">Edit</a>
+        <a href="/delete/{{m.id}}/">Delete</a>
+    </li>
+    {% endfor %}
+</ul>

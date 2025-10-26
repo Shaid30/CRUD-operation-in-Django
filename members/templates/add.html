@@ -1,0 +1,7 @@
+<h1>Add Member</h1>
+<form method="POST">
+    {% csrf_token %}
+    Name: <input type="text" name="name"><br>
+    Email: <input type="email" name="email"><br>
+    <button type="submit">Save</button>
+</form>

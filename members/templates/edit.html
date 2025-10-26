@@ -1,0 +1,7 @@
+<h1>Edit Member</h1>
+<form method="POST">
+    {% csrf_token %}
+    Name: <input type="text" name="name" value="{{member.name}}"><br>
+    Email: <input type="email" name="email" value="{{member.email}}"><br>
+    <button type="submit">Update</button>
+</form>
